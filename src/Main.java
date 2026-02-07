@@ -55,30 +55,30 @@ public class Main {
         } System.out.println();
 
         System.out.println("Задача№5");
-        int mothNumber = 17;
-        switch (mothNumber){
+        int monthNumber = 17;
+        switch (monthNumber){
             case 1:
             case 2:
             case 12:
-                System.out.println(mothNumber+ "й месяц - Зима!");
+                System.out.println(monthNumber+ "й месяц - Зима!");
                 break;
             case 3:
             case 4:
             case 5:
-                System.out.println(mothNumber+ "й месяц - Весна!");
+                System.out.println(monthNumber+ "й месяц - Весна!");
                 break;
             case 6:
             case 7:
             case 8:
-                System.out.println(mothNumber+ "й месяц - Лето!");
+                System.out.println(monthNumber+ "й месяц - Лето!");
                 break;
             case 9:
             case 10:
             case 11:
-                System.out.println(mothNumber+ "й месяц - Осень!");
+                System.out.println(monthNumber+ "й месяц - Осень!");
                 break;
             default:
-                System.out.println(mothNumber+ "й. Такого месяца нет!");
+                System.out.println(monthNumber+ "й. Такого месяца нет!");
         } System.out.println();
         System.out.println("Finished! Thanks!");
 
